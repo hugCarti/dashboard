@@ -1,0 +1,22 @@
+footer {
+    display: flex;
+    margin: 5rem;
+    width: 100%;
+    text-align: center;
+    justify-content: center;
+    padding: 1rem;
+    background-color: #ffd6f6;
+}
+
+footer ul {
+    margin: 0;
+    list-style: none;
+    gap: 5rem;
+}
+
+footer ul li {
+    padding: 1.2rem;
+    color: #530041;
+    font-size: 1.1rem;
+    cursor: pointer;
+}

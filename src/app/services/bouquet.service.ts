@@ -24,7 +24,6 @@ export class BouquetService {
             id: 3,
             name: 'Orchidées Exotiques',
             price: 39.99,
-
             description: 'Un bouquet élégant d\'orchidées exotiques, parfait pour une occasion spéciale.',
             imageUrl: 'assets/images/orchidees-exotiques.jpg'
         },

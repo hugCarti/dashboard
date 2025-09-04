@@ -1,1 +1,9 @@
-<p>produits works!</p>
+<main>
+    @for (bouquet of bouquets; track bouquet.id) {
+        <figure>
+            <h3>{{ bouquet.name }}</h3>
+            <p>{{ bouquet.price }}</p>
+            <p>{{ bouquet.description }}</p>
+        </figure>
+    }
+</main>
